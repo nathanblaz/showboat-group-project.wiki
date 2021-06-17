@@ -1,1 +1,1 @@
-![showboat-db-schema-v1](https://ibb.co/VTmcgFJ)
+![showboat-db-schema-v1](https://i.ibb.co/jDRPyCb/showboat-db-schema-v1.png)
