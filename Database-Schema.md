@@ -36,7 +36,7 @@
 
 | ColumnName | DataType     | Details               |
 | ---------- | ------------ | --------------------- |
-| id         | varcharacter | not null, primary key |
+| id         | integer      | not null, primary key |
 | title      | varcharacter | not null              |
 | caption    | varcharacter |                       |
 | image_url  | varcharacter | not null              |
@@ -47,7 +47,24 @@
 
 ### Comments
 
+| ColumnName | DataType | Details               |
+| ---------- | -------- | --------------------- |
+| id         | integer  | not null, primary key |
+| comment    | text     |                       |
+| photo_id   | integer  | foreign key           |
+| user_id    | integer  | foreign key           |
+
 ### Tags
+
+| ColumnName | DataType | Details               |
+| ---------- | -------- | --------------------- |
+| id         | integer  | not null, primary key |
+| tag_name   | varchar  |                       |
 
 ### Tags_photos_join
 
+| ColumnName | DataType | Details               |
+| ---------- | -------- | --------------------- |
+| id         | integer  | not null, primary key |
+| photo_id   | integer  | foreign key           |
+| tag_id     | integer  | foreign key           |
