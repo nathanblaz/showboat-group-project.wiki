@@ -3,3 +3,12 @@
 ![showboat-db-schema-v1](https://i.ibb.co/jDRPyCb/showboat-db-schema-v1.png)
 
 ## Tables
+
+| ColumnName      | DataType      | Details                   |
+| --------------- | ------------- | ------------------------- |
+| id              | integer       | not null, primary key     |
+| username        | string        | not null                  |
+| email           | string        | unique, not null, indexed |
+| hashed_password | string.binary | not null                  |
+| createdAt       | timestamp     | not null                  |
+| updatedAt       | timestamp     | not null                  |
