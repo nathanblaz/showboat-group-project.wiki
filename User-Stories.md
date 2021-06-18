@@ -36,6 +36,8 @@
 ## Create 
 
 - As a logged in user, I want to be able to upload and post my photos to the website with an easy to see and access "add a photo" button that persists in the navbar and redirects me to the /upload page.
+- The upload form will have areas to input a title, description, file upload button / file picker dialog, and a date taken field.
+- Upon successful upload, the website will redirect to that individual photo's page, where the phot can be viewed, edited, or deleted.
 
 ## View
 
@@ -43,7 +45,7 @@
   - When I am on the activity page:
     - I can view the most recent photos.
       - So that I can see and comment on the photos posted by other users.
-- As either a logged in or non-logged in user, I can view a specific photo and the associated comments and tags.
+- As either a logged in or non-logged in user, I can view a specific photo and the associated comments and tags. I can do this by clicking on a photo on either the activity page, the user page, or the album page.
   - So that I can read other user's comments/tags and add my own - as an authenticated user.
 
 ## Update
