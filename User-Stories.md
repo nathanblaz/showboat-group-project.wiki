@@ -68,21 +68,28 @@
 
 - As a logged in user, I want to be able to create my own photo albums with which to organize my uploaded photos.
 - When I am on the albums page:
-  - I can click a "create album" button, which will present a modal, where I can add my photos to the albums.
+  - I can click a "create album" button, which will present a modal, where I can input an album's title, description.
+  - The album page will be updated with the new album added.
 
 ## View
 
-- As either a logged in or non-logged in user I want to be able to view albums that have been created by myself and others.
+- As a logged in I want to be able to view albums that have been created by myself and others.
+- When I am on an album's page:
+  - I can view the photos in that album.
 
 ## Update
 
 - As a logged in user, I want to be able to edit the contents of my albums.
-- When I am on the album page
-- When I am on the photo page
+- When I am on an album's page:
+ - I can click an "edit album" button that will present a modal, where I can input the album's title and description.
+- When I am on the photos page:
+  - I can click an "add to album" button to select from a dropdown of album titles, specifying an album to add the photo to.
 
 ## Delete
 
 - As a logged in user, I want to be able to delete my albums.
+- When I am on an album's page:
+ - I can click a "delete album" button. A modal dialogue prompt will be displayed to confirm that the user wants to delete the album. Upon confirmation, the website will redirect the user to the user's albums page.
 
 # Comments
 
