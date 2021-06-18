@@ -31,3 +31,23 @@
 | id         | integer  | not null, primary key |
 | album_id   | integer  | foreign key           |
 | photo_id   | integer  | foreign key           |
+
+### Photos
+
+| ColumnName | DataType     | Details               |
+| ---------- | ------------ | --------------------- |
+| id         | varcharacter | not null, primary key |
+| title      | varcharacter | not null              |
+| caption    | varcharacter |                       |
+| image_url  | varcharacter | not null              |
+| user_id    | integer      | foreign key           |
+| date_taken | date         |                       |
+| created_at | timestamp    | not null              |
+| updated_at | timestamp    | not null              |
+
+### Comments
+
+### Tags
+
+### Tags_photos_join
+
