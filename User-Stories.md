@@ -1,4 +1,6 @@
-## User Sign-Up
+# Users
+
+## Sign-Up
 
 - As an unregistered user, I want to be able to sign up for the website via a sign-up form.
   - When I'm on the home/users/sign-up page: 
@@ -10,7 +12,7 @@
       password.
     - So that I can try to login, again, without needing to refill forms that contain valid data.
 
-## User Log In / Log Out
+## Log In / Log Out
 
 - As a registered user, I want to be able to login and logout from the website. When logged in, I want to have access to registered-user- 
   only features.
@@ -30,27 +32,58 @@
 - I would like to have an easy to see and access button to become a demo user.
   - So that I can test features and functionality without having to register.
 
-## Not Logged In
+## Non-Logged In
 
 - When trying to do things that require authentication like posting or creating photos/albums:
   - I would like to be redirected to sign-up/login page.
 
-## Photos
+# Photos
+
+## Create 
 
 - As a logged in user, I want to be able to upload and post my photos to the website with an easy to see and access "add a photo" button 
-  that appears in the navbar and redirects me to the /upload page.
-- As either a logged in or non-logged in user I want to be able to view photos that have been posted to the website.
-- As a logged in user, I want to be able to edit details related to my photo and how it is presented.
-- As a logged in user, I want to be able to delete my own photos from the website.
+  that persists in the navbar and redirects me to the /upload page.
 
-## Albums
+## View
+
+- As either a logged in or non-logged in user I want to be able to view photos that have been posted to the website.
+  - When I am on the activity page:
+    - I can view the most recent photos.
+      - So that I can see and comment on the photos posted by other users.
+- As either a logged in or non-logged in user, I can view a specific photo and the associated comments and tags.
+  - So that I can read other user's comments/tags and add my own - as an authenticated user.
+
+## Update
+
+- As a logged in user, I want to be able to edit details related to my photo and how it is presented.
+  - I want an easy to access edit button when I am on the photo's page and be redirected to the pre-populated upload page for the photo.
+    - So that I can fix any errors in my original upload, or edit my caption.
+
+## Delete
+
+- As a logged in user, I want to be able to delete my own photos from the website by clicking an easily accessible delete button on the 
+  photos' pages.
+  - When I am on the individual photo's page:
+    - I can click "Delete" to permanently delete a photo I have posted.
+
+# Albums
+
+## Create
+## View
+## Update
+## Delete
 
 - As a logged in user, I want to be able to create my own photo albums with which to organize my uploaded photos.
 - As either a logged in or non-logged in user I want to be able to view albums that have been created by myself and others.
 - As a logged in user, I want to be able to edit the contents of my albums.
 - As a logged in user, I want to be able to delete my albums.
 
-## Comments
+# Comments
+
+## Create
+## View
+## Update
+## Delete
 
 - As a logged in user, I want to be able to post comments to photos.
 - As either a logged in or non-logged in user I want to be able to view comments that have been posted to photos.
