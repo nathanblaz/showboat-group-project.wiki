@@ -4,6 +4,8 @@
 
 ## Tables
 
+### Users
+
 | ColumnName      | DataType      | Details                   |
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -12,3 +14,4 @@
 | hashed_password | string.binary | not null                  |
 | createdAt       | timestamp     | not null                  |
 | updatedAt       | timestamp     | not null                  |
+
