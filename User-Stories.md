@@ -69,7 +69,13 @@
 # Albums
 
 ## Create
+
+   - As a logged in user, while on my user page I want to be able to create albums by clicking a create album button and add my photos to the albums where I can organize my uploaded photos.
+
 ## View
+
+   - 
+
 ## Update
 ## Delete
 
