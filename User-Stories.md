@@ -3,12 +3,12 @@
 ## Sign-Up
 
 - As an unregistered user, I want to be able to sign up for the website via a sign-up form, either by clicking a button on the splash page and/or from the sign up button on the navbar. Upon click, the button should redirect to the sign-up page.
-  - When I'm on the sign-up page: 
-    - I would like the website to log me in upon successful completion and valid submission of the sign-up form so that I can seamlessly access the site's functionality as an authenticated user.
-    - Upon successful authentication, I should be directed to an activity page that displays the most recent photos posted by other users.
-    - When I enter invalid data on the sign-up form:
-      - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
-      - So that I can try to login, again, without needing to refill forms that contain valid data.
+- When I'm on the sign-up page: 
+  - I would like the website to log me in upon successful completion and valid submission of the sign-up form so that I can seamlessly access the site's functionality as an authenticated user.
+  - Upon successful authentication, I should be directed to an activity page that displays the most recent photos posted by other users.
+  - When I enter invalid data on the sign-up form:
+    - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
+    - So that I can try to login, again, without needing to refill forms that contain valid data.
 
 ## Log In / Log Out
 
