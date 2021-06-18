@@ -2,7 +2,7 @@
 
 ## Sign-Up
 
-- As an unregistered user, I want to be able to sign up for the website via a sign-up form.
+- As an unregistered user, I want to be able to sign up for the website via a sign-up form, either by clicking a button on the splash page and/or from the sign up button on the navbar. Upon click, the button should redirect to the sign-up page.
   - When I'm on the sign-up page: 
     - I would like the website to log me in upon successful completion and valid submission of the sign-up form so that I can seamlessly access the site's functionality as an authenticated user.
     - Upon successful authentication, I should be directed to an activity page that displays the most recent photos posted by other users.
