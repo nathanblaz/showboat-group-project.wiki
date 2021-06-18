@@ -3,27 +3,24 @@
 ## Sign-Up
 
 - As an unregistered user, I want to be able to sign up for the website via a sign-up form.
-  - When I'm on the home/users/sign-up page: 
+  - When I'm on the sign-up page: 
     - I would like the website to log me in upon successful completion and valid submission of the sign-up form.
       - So that I can seamlessly access the site's functionality as an authenticated user.
       - Upon successful authentication, I should be directed to an activity page that displays the most recent photos posted by other users.
   - When I enter invalid data on the sign-up form:
-    - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my 
-      password.
+    - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
     - So that I can try to login, again, without needing to refill forms that contain valid data.
 
 ## Log In / Log Out
 
-- As a registered user, I want to be able to login and logout from the website. When logged in, I want to have access to registered-user- 
-  only features.
+- As a registered user, I want to be able to login and logout from the website. When logged in, I want to have access to registered-user-only features.
  - I would like to be able to enter my username, email, and password on a clearly laid out form.
    - When I enter invalid data on the login form:
-     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my 
-      password.
+     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
 - I would like the website to log me in upon successful authentication.
   - Successful authentication occurs when my password hash matches the stored hash.
 - I would like to have an easy to access button to log out.
-  - When on any page and logged in. The button should be in the navbar.
+  - When on any page and logged in. The button should be an option in a drop down menu on the navbar.
   - Upon logout, I should be directed to the home page.
 
 ## Demo User
