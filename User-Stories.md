@@ -35,8 +35,7 @@
 
 ## Create 
 
-- As a logged in user, I want to be able to upload and post my photos to the website with an easy to see and access "add a photo" button 
-  that persists in the navbar and redirects me to the /upload page.
+- As a logged in user, I want to be able to upload and post my photos to the website with an easy to see and access "add a photo" button that persists in the navbar and redirects me to the /upload page.
 
 ## View
 
