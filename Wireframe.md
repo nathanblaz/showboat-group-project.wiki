@@ -1,1 +1,1 @@
-![showboat-wireframe-v1](https://ibb.co/tQMxz74)
+![showboat-wireframe-v1](https://i.ibb.co/BcVrGXt/showboat-wireframe-v1.png)
