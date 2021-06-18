@@ -94,37 +94,55 @@
 # Comments
 
 ## Create
-- As a logged in user, 
-  - I want to be able to post a comment in a easy to see but good-looking text area that appears on an individual photo page
-  - on submit of comment, the new comment appears in rendered list of comments
+
+- As a logged in user, I want to be able to post a comment. 
+  - When I am on an individual photo page:
+    - I can compose my comment in a textarea.
+    - On submit of comment, the new comment appears in rendered list of comments.
 
 ## View
+
 - As either a logged in or non-logged in user I want to be able to view comments that have been posted to photos on the individual photo page.
 
 ## Update
-- As a logged in user, I want to be able to click an edit button on my own comments
-  - The edit button renders the textarea autofilled with the comment content
-  - on submit of comment, the edited comment appears in rendered list of comments
+
+- As a logged in user, I want to be able to click an edit button on my own comments.
+  - When I am on an individual photo page:
+    - Comments I have posted will have an edit button.
+      - The edit button renders the textarea autofilled with the comment content.
+      - On submit of comment, the edited comment appears in rendered list of comments.
 
 ## Delete
-- As a logged in user, I want to be able to delete my comments from photos via a delete button
+
+- As a logged in user, I want to be able to delete my comments.
+  -When I am on an individual photo page:
+    - Comments I have posted will have a delete button.
 
 # Tags
+
 ## Create
-- As a logged in user, I want to be able to OPTIONALLY add tags to photos when I upload them
-  - On the individual photo page, I want to be able to input a new tag into a textfield
-    -which will be added to the photo's tags
+
+- As a logged in user, I want to be able to tag my photos.
+  - When I upload a photo:
+    - Tags are an optional field in the form.
+  - When I am on an individual photo page:
+    - I want to be able to input a new tag into a textfield, which will be added to the photo's tags.
 
 ## View
+
 - As either a logged in or non-logged in user I want to be able to view collections of photos by tag.
-- On an individual photo's page, I want to see a sidebar that lists the photo's tags.
+- When I am on an individual photo's page:
+  - I want to see a sidebar that lists the photo's tags.
   - Clicking on a tag in the sidebar will bring me to a page rendering all photos with that tag.
 
 ## Update
+
 - As a logged in user, I want to be able to edit the tags that I have applied to photos.
   -This would happen in the photo update user interaction.
 
 ## Delete
-- Users cannot delete a tag (because it may be in use by other users' photos)
+
+- Users cannot delete a tag from the database (because it may be in use by other users' photos).
 - As a logged in user, I want to be able to remove a tag that I have applied to a photo.
-  - This is a PUT request
+  - While I am updating a photo:
+    - I want to be able to remove a tag.
