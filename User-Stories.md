@@ -13,9 +13,9 @@
 ## Log In / Log Out
 
 - As a registered user, I want to be able to login and logout from the website. When logged in, I want to have access to registered-user-only features.
- - I would like to be able to enter my username, email, and password on a clearly laid out form on the login page.
-   - When I enter invalid data on the login form:
-     - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
+- I would like to be able to enter my username, email, and password on a clearly laid out form on the login page.
+ - When I enter invalid data on the login form:
+   - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
 - I would like the website to log me in upon successful authentication.
   - Successful authentication occurs when my password hash matches the stored hash.
 - I would like to have an easy to access button to log out.
