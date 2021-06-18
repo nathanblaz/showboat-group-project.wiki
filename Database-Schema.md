@@ -22,3 +22,12 @@
 | id         | integer  | not null, primary key |
 | album_id   | integer  | foreign key           |
 | photo_id   | integer  | foreign key           |
+
+### Albums
+
+| ColumnName  | DataType     | Details               |
+| ----------- | ------------ | --------------------- |
+| id          | integer      | not null, primary key |
+| title       | varcharacter | not null              |
+| description | varcharacter | not null              |
+| user_id     | integer      | foreign key           |
