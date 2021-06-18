@@ -23,9 +23,8 @@
 
 ## Demo User
 
-- I would like to have full access like a normal user without having to log in.
-- I would like to have an easy to see and access button to become a demo user.
-  - So that I can test features and functionality without having to register.
+- I would like to have full access like a normal user without having to register or log in, so that I can test features and functionality.
+- I would like to have an easy to see and access demo button on the navbar.
 
 ## Non-Logged In
 
