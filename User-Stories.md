@@ -18,8 +18,7 @@
    - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries - except my password.
 - I would like the website to log me in upon successful authentication.
   - Successful authentication occurs when my password hash matches the stored hash.
-- I would like to have an easy to access button to log out.
-  - When on any page and logged in. The button should be an option in a drop down menu on the navbar.
+- I would like to have an easy to access button to log out when on any page and logged in. The button should be an option in a drop down user menu on the navbar.
   - Upon logout, I should be directed to the home page.
 
 ## Demo User
