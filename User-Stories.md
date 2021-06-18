@@ -19,7 +19,7 @@
 - I would like the website to log me in upon successful authentication.
   - Successful authentication occurs when my password hash matches the stored hash.
 - I would like to have an easy to access button to log out when on any page and logged in. The button should be an option in a drop down user menu on the navbar.
-  - Upon logout, I should be directed to the home page.
+  - Upon logout, I should be redirected to the home page.
 
 ## Demo User
 
@@ -37,7 +37,7 @@
 
 - As a logged in user, I want to be able to upload and post my photos to the website with an easy to see and access "add a photo" button that persists in the navbar and redirects me to the /upload page.
 - The upload form will have areas to input a title, description, file upload button / file picker dialog, and a date taken field.
-- Upon successful upload, the website will redirect to that individual photo's page, where the phot can be viewed, edited, or deleted.
+- Upon successful upload, the website will redirect to that individual photo's page, where the photo can be viewed, edited, or deleted.
 
 ## View
 
@@ -45,38 +45,43 @@
   - When I am on the activity page:
     - I can view the most recent photos.
       - So that I can see and comment on the photos posted by other users.
-- As either a logged in or non-logged in user, I can view a specific photo and the associated comments and tags. I can do this by clicking on a photo on either the activity page, the user page, or the album page.
+- As either a logged in or non-logged in user, I can view a specific photo and the associated comments and tags. I can do this by clicking on a photo on either the activity page, the user page, or the album page. Upon clicking the button I am redirected to that photo's page.
   - So that I can read other user's comments/tags and add my own - as an authenticated user.
+- When I am on an individual photo's page, I can view that photo, as well as add it to an album, edit it's details, or delete it by clicking the relevant buttons.
 
 ## Update
 
 - As a logged in user, I want to be able to edit details related to my photo and how it is presented.
-  - I want an easy to access edit button when I am on the photo's page and be redirected to the pre-populated upload page for the photo.
+  - I want an easy to access edit button when I am on the photo's page that will redirect me to the pre-populated upload page for the photo.
     - So that I can fix any errors in my original upload, or edit my caption.
+  - Upon successful submission, the website redirects to that photo's page.
 
 ## Delete
 
-- As a logged in user, I want to be able to delete my own photos from the website by clicking an easily accessible delete button on the 
-  photos' pages.
+- As a logged in user, I want to be able to delete my own photos from the website by clicking an easily accessible delete button on the photos' pages.
   - When I am on the individual photo's page:
-    - I can click "Delete" to permanently delete a photo I have posted.
+    - I can click "Delete" to permanently delete a photo I have posted. A modal dialogue prompt will be displayed to confirm that the user wants to delete the photo. Upon confirmation, the website will redirect the user to the user's photos page.
 
 # Albums
 
 ## Create
 
-   - As a logged in user, while on my user page I want to be able to create albums by clicking a create album button and add my photos to the albums where I can organize my uploaded photos.
+- As a logged in user, I want to be able to create my own photo albums with which to organize my uploaded photos.
+- When I am on the albums page:
+  - I can click a "create album" button, which will present a modal, where I can add my photos to the albums.
 
 ## View
 
-   - 
+- As either a logged in or non-logged in user I want to be able to view albums that have been created by myself and others.
 
 ## Update
+
+- As a logged in user, I want to be able to edit the contents of my albums.
+- When I am on the album page
+- When I am on the photo page
+
 ## Delete
 
-- As a logged in user, I want to be able to create my own photo albums with which to organize my uploaded photos.
-- As either a logged in or non-logged in user I want to be able to view albums that have been created by myself and others.
-- As a logged in user, I want to be able to edit the contents of my albums.
 - As a logged in user, I want to be able to delete my albums.
 
 # Comments
