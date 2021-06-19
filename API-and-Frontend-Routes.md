@@ -1,54 +1,45 @@
 ## API Routes
 
 ### auth routes 
-#### GET
 
-- `api/auth/login`
-- `api/auth/logout`
-- `api/auth/signup`
-- `api/auth/unauthorized`
+- GET
+    - `api/auth/login`
+    - `api/auth/logout`
+    - `api/auth/signup`
+    - `api/auth/unauthorized`
 
-#### POST
-
-- `api/auth/login`
-- `api/auth/logout`
-- `api/auth/signup`
+- POST
+    - `api/auth/login`
+    - `api/auth/logout`
+    - `api/auth/signup`
 
 ### photos
 
-#### GET
+- GET
+    - `api/photos`
 
-- `api/photos`
+- POST
+    - `api/photos`
 
-#### POST
+- PUT
+    - `api/photos/:id` 
 
-- `api/photos`
-
-#### PUT
-
-- `api/photos/:id` 
-
-#### DELETE
-
-- `api/photos/:id`
+- DELETE
+    - `api/photos/:id`
 
 ### albums
 
-#### GET
+- GET
+    - `api/albums`
 
-- `api/albums`
+- POST
+    - `api/albums`
 
-#### POST
+- PUT
+    - `api/albums/:id` 
 
-- `api/albums`
-
-#### PUT
-
-- `api/albums/:id` 
-
-#### DELETE
-
-- `api/albums/:id`
+- DELETE
+    - `api/albums/:id`
 
 ## Frontend Routes
 
