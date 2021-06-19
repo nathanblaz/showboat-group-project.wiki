@@ -16,6 +16,13 @@
 
 ### photos
 
+#### POST
+
+- `api/photos`
+
+#### DELETE
+
+- `api/photos/:id`
 
 ## Frontend Routes
 
