@@ -16,6 +16,10 @@
 
 ### photos
 
+#### GET
+
+- `api/photos`
+
 #### POST
 
 - `api/photos`
