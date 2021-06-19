@@ -41,6 +41,28 @@
 - DELETE
     - `api/albums/:id`
 
+### comments
+
+- POST
+    - `api/comments`
+
+- PUT
+    - `api/comments/:id` 
+
+- DELETE
+    - `api/comments/:id`
+
+### tags
+
+- GET
+    - `api/tags`
+
+- POST
+    - `api/tags`
+
+- PUT
+    - `api/tags/:id` 
+
 ## Frontend Routes
 
 ### users
