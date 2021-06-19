@@ -1,6 +1,6 @@
 ## API Routes
 
-### auth routes 
+### Auth routes 
 
 - GET
     - `api/auth/login`
@@ -13,7 +13,7 @@
     - `api/auth/logout`
     - `api/auth/signup`
 
-### photos
+### Photos routes
 
 - GET
     - `api/photos`
@@ -27,7 +27,7 @@
 - DELETE
     - `api/photos/:id`
 
-### albums
+### Albums routes
 
 - GET
     - `api/albums`
@@ -41,7 +41,7 @@
 - DELETE
     - `api/albums/:id`
 
-### comments
+### Comments routes
 
 - POST
     - `api/comments`
@@ -52,7 +52,7 @@
 - DELETE
     - `api/comments/:id`
 
-### tags
+### Tags routes 
 
 - GET
     - `api/tags`
@@ -65,18 +65,18 @@
 
 ## Frontend Routes
 
-### users
+### Users routes
 
 - `/login` Renders a login form
 - `/signup` Renders a signup form
 - `/users/:id` Renders a specific user page
 
-### photos
+### Photos routes
 
 - `/users/:id/photos/` Renders a users photos page
 - `/users/:id/photos/:id` Renders a specific photos page. Comments and tags also render on this page.
 
-### albums
+### Albums routes
 
 - `/users/:id/albums/` Renders a users photos page
 - `/users/:id/albums/:id` Renders a specific photos page
