@@ -14,6 +14,9 @@
 - `api/auth/logout`
 - `api/auth/signup`
 
+### photos
+
+
 ## Frontend Routes
 
 #### GET
