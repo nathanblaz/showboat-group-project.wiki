@@ -19,9 +19,14 @@
 
 ## Frontend Routes
 
+### users
+
 #### GET
 - `/login` Renders a login form
 - `/signup` Renders a signup form
 - `/users/:id` Renders a specific user page
 
+### photos
 
+- `/users/:id/photos/` Renders a users photos page
+- `/users/:id/photos/:id` Renders a specific photos page
