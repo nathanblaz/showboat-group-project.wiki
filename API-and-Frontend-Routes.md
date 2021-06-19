@@ -45,7 +45,6 @@
 
 ### users
 
-#### GET
 - `/login` Renders a login form
 - `/signup` Renders a signup form
 - `/users/:id` Renders a specific user page
@@ -54,3 +53,8 @@
 
 - `/users/:id/photos/` Renders a users photos page
 - `/users/:id/photos/:id` Renders a specific photos page
+
+### albums
+
+- `/users/:id/albums/` Renders a users photos page
+- `/users/:id/albums/:id` Renders a specific photos page
