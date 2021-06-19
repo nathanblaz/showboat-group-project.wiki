@@ -52,9 +52,10 @@
 ### photos
 
 - `/users/:id/photos/` Renders a users photos page
-- `/users/:id/photos/:id` Renders a specific photos page
+- `/users/:id/photos/:id` Renders a specific photos page. Comments and tags also render on this page.
 
 ### albums
 
 - `/users/:id/albums/` Renders a users photos page
 - `/users/:id/albums/:id` Renders a specific photos page
+
