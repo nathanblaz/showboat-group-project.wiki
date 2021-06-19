@@ -3,23 +3,23 @@
 ### auth routes 
 #### GET
 
-- api/auth/login GET
-- api/auth/logout GET
-- api/auth/signup GET
-- api/auth/unauthorized GET
+- api/auth/login
+- api/auth/logout
+- api/auth/signup
+- api/auth/unauthorized
 
 #### POST
 
-- api/auth/login POST
-- api/auth/logout POST
-- api/auth/signup POST
-
+- api/auth/login
+- api/auth/logout
+- api/auth/signup
 
 ## Frontend Routes
+
 #### GET
-- /login GET
-- /logout GET
-- /signup GET
+- `/login` Renders a login form
+- /logout
+- /signup
 
 - /users/:id 
 
