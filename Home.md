@@ -1,4 +1,4 @@
-Welcome to the python-group-project wiki!
+Welcome to the Showboat wiki!
 
 [[API and Frontend Routes]]
 
