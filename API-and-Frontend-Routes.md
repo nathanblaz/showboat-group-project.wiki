@@ -10,17 +10,15 @@
 
 #### POST
 
-- api/auth/login
-- api/auth/logout
-- api/auth/signup
+- `api/auth/login`
+- `api/auth/logout`
+- `api/auth/signup`
 
 ## Frontend Routes
 
 #### GET
 - `/login` Renders a login form
-- /logout
-- /signup
-
-- /users/:id 
+- `/signup` Renders a signup form
+- `/users/:id` Renders a specific user page
 
 
