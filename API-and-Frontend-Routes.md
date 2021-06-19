@@ -32,6 +32,24 @@
 
 - `api/photos/:id`
 
+### albums
+
+#### GET
+
+- `api/albums`
+
+#### POST
+
+- `api/albums`
+
+#### PUT
+
+- `api/albums/:id` 
+
+#### DELETE
+
+- `api/albums/:id`
+
 ## Frontend Routes
 
 ### users
