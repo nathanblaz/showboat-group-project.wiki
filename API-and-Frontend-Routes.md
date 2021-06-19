@@ -20,6 +20,10 @@
 
 - `api/photos`
 
+#### PUT
+
+- `api/photos/:id` 
+
 #### DELETE
 
 - `api/photos/:id`
