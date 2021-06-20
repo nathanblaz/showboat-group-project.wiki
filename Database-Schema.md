@@ -11,6 +11,7 @@
 | id              | integer       | not null, primary key     |
 | username        | string        | not null                  |
 | email           | string        | unique, not null, indexed |
+| avatar          | string        |                           |
 | hashed_password | string.binary | not null                  |
 | createdAt       | timestamp     | not null                  |
 | updatedAt       | timestamp     | not null                  |
