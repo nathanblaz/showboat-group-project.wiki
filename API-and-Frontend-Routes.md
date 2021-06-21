@@ -73,7 +73,8 @@
 
 ### Photos routes
 
-- `/users/:id/photos/` Renders a users photos page
+- `/users/:id/upload/` Renders a photo upload page 
+- `/users/:id/photos/` Renders an users photos page
 - `/users/:id/photos/:id` Renders a specific photos page. Comments and tags also render on this page.
 
 ### Albums routes
