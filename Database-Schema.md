@@ -9,10 +9,10 @@
 | ColumnName      | DataType      | Details                   |
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
-| username        | string        | not null                  |
-| email           | string        | unique, not null          |
-| avatar          | string        |                           |
-| hashed_password | string.binary | not null                  |
+| username        | string(40)    | not null                  |
+| email           | string(255)   | unique, not null          |
+| avatar          | string(1000)  |                           |
+| hashed_password | string(255)   | not null                  |
 | createdAt       | timestamp     | not null                  |
 | updatedAt       | timestamp     | not null                  |
 
@@ -39,7 +39,7 @@
 | ---------- | ------------ | --------------------- |
 | id         | integer      | not null, primary key |
 | title      | varcharacter | not null              |
-| caption    | varcharacter |                       |
+| caption    | text         |                       |
 | image_url  | varcharacter | not null              |
 | user_id    | integer      | foreign key           |
 | date_taken | date         |                       |
