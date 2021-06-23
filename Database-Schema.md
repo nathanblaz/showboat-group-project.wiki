@@ -62,7 +62,7 @@
 | ColumnName | DataType | Details               |
 | ---------- | -------- | --------------------- |
 | id         | integer  | not null, primary key |
-| name       | varchar  |                       |
+| name       | varchar  | unique                |
 
 ### Tags_photos_join
 
