@@ -10,7 +10,7 @@
 | --------------- | ------------- | ------------------------- |
 | id              | integer       | not null, primary key     |
 | username        | string        | not null                  |
-| email           | string        | unique, not null, indexed |
+| email           | string        | unique, not null          |
 | avatar          | string        |                           |
 | hashed_password | string.binary | not null                  |
 | createdAt       | timestamp     | not null                  |
@@ -62,7 +62,7 @@
 | ColumnName | DataType | Details               |
 | ---------- | -------- | --------------------- |
 | id         | integer  | not null, primary key |
-| tag_name   | varchar  |                       |
+| name       | varchar  |                       |
 
 ### Tags_photos_join
 
