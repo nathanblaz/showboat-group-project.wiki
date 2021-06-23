@@ -54,6 +54,8 @@
 | comment    | text     |                       |
 | photo_id   | integer  | foreign key           |
 | user_id    | integer  | foreign key           |
+| createdAt  | timestamp| not null              |
+| updatedAt  | timestamp| not null              |
 
 ### Tags
 
