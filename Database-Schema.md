@@ -21,8 +21,8 @@
 | ColumnName  | DataType     | Details               |
 | ----------- | ------------ | --------------------- |
 | id          | integer      | not null, primary key |
-| title       | varcharacter | not null              |
-| description | varcharacter | not null              |
+| title       | string(100)  | not null              |
+| description | text         | not null              |
 | user_id     | integer      | foreign key           |
 
 ### Albums_photos_join
@@ -38,9 +38,9 @@
 | ColumnName | DataType     | Details               |
 | ---------- | ------------ | --------------------- |
 | id         | integer      | not null, primary key |
-| title      | varcharacter | not null              |
+| title      | string(100)  | not null              |
 | caption    | text         |                       |
-| image_url  | varcharacter | not null              |
+| image_url  | string(1000) | not null              |
 | user_id    | integer      | foreign key           |
 | date_taken | date         |                       |
 | created_at | timestamp    | not null              |
@@ -59,10 +59,10 @@
 
 ### Tags
 
-| ColumnName | DataType | Details               |
-| ---------- | -------- | --------------------- |
-| id         | integer  | not null, primary key |
-| name       | varchar  | unique                |
+| ColumnName | DataType    | Details               |
+| ---------- | ----------- | --------------------- |
+| id         | integer     | not null, primary key |
+| name       | string(50)  | unique                |
 
 ### Tags_photos_join
 
