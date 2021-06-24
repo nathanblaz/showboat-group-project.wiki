@@ -1,1 +1,1 @@
-![showboat-wireframe-v1](https://i.ibb.co/BcVrGXt/showboat-wireframe-v1.png)
+![](https://raw.githubusercontent.com/nathanblaz/showboat-group-project/main/documentation/showboat-wireframe-v1.png)
