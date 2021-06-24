@@ -1,6 +1,6 @@
 ## Diagram
 
-![showboat-db-schema-v2](https://i.ibb.co/rZMq1Jd/showboat-db-schema-v2.png)
+![https://raw.githubusercontent.com/nathanblaz/showboat-group-project/main/documentation/showboat-db-schema-v4.png)
 
 ## Tables
 
